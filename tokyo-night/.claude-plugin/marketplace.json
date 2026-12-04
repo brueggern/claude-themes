@@ -1,0 +1,5 @@
+{
+  "name": "claude-themes",
+  "owner": { "name": "brueggern" },
+  "plugins": [{ "name": "tokyo-night", "source": "./" }]
+}
