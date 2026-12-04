@@ -1,0 +1,5 @@
+{
+  "name": "themes",
+  "version": "0.2.0",
+  "description": "Color themes for the Claude desktop app: Tokyo Night, Night Owl, Catppuccin, Nord and Dracula. Switch with /themes."
+}
